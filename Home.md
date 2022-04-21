@@ -1,4 +1,4 @@
-Welcome to the gds-tutorial wiki!
+This gds-tutorial wiki is a copy I created for the [H4LA](https://github.com/hackforla/data-science/wiki/Geospatial-Data-Analysis) wiki.
 # Introduction
 
 Geospatial data is important in many civic tech projects.  The data, published by various stakeholders, are used in multiple hackforla projects.  A few recent examples include:
